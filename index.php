@@ -11,11 +11,12 @@
         <header>
             <div class="controls">
                 <select id="citySelect" class="city-selector">
-                    <option value="456173">Rīga</option>
-                    <option value="460413">Daugavpils</option>
-                    <option value="460282">Liepāja</option>
-                    <option value="456202">Jelgava</option>
-                    <option value="460413">Jūrmala</option>
+                    <option value="riga,latvia">Rīga</option>
+                    <option value="daugavpils,latvia">Daugavpils</option>
+                    <option value="liepaja,latvia">Liepāja</option>
+                    <option value="jelgava,latvia">Jelgava</option>
+                    <option value="jurmala,latvia">Jūrmala</option>
+                    <option value="cesis,latvia">Cēsis</option>
                 </select>
                 
                 <div class="toggle-group">

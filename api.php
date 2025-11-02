@@ -2,8 +2,8 @@
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
-$cityId = isset($_GET['city']) ? $_GET['city'] : '456173';
-$apiUrl = "https://emo.lv/weather-api/forecast?city_id=" . $cityId;
+$city = isset($_GET['city']) ? $_GET['city'] : 'riga,latvia';
+$apiUrl = "https://emo.lv/weather-api/forecast/?city=" . urlencode($city);
 
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL, $apiUrl);

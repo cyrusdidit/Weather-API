@@ -60,6 +60,8 @@ A modern weather forecast application built with PHP, HTML, CSS, and JavaScript 
 - Fixed data integrity: Removed Math.random() fabricated data, now using real API values with linear interpolation
 - Fixed placeholder data: Air quality, visibility, and moon data now show "N/A" when unavailable
 - Fixed pressure display: Now shows actual hPa values from API instead of placeholders
+- Fixed city switching: Updated API to use city names (city=riga,latvia) instead of city IDs for proper multi-city support
+- Added Cēsis to the city list (6 cities now available)
 
 ## User Preferences
 - Default theme: Dark mode

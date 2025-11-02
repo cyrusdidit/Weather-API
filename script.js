@@ -1,6 +1,6 @@
 let weatherData = null;
 let isCelsius = true;
-let currentCity = '456173';
+let currentCity = 'riga,latvia';
 
 const weatherIcons = {
     '01d': '☀️', '01n': '🌙',
